@@ -2,4 +2,5 @@
 
 - 1 Feature, 1 Branch
 - Code review before any merge
-- Small, discrete commits
+- Small, descriptive commits
+- Don't commit/push broken code
