@@ -13,7 +13,7 @@ Welcome to the hidden village wiki! Here are the basic documentation elements th
 Using WSL on Windows:
 [Follow the instructions to set up WSL on windows](https://docs.microsoft.com/en-us/windows/wsl/setup/environment). 
 Once finished, install NVM, node and yarn as suggested in ReadMe within WSL. 
-Clone the repo with $ git clone \<Paste SSH Here\> without using **sudo** to avoid [Error: Permission denied (publickey)](https://docs.github.com/en/authentication/troubleshooting-ssh/error-permission-denied-publickey).
+Clone the repo with <mark>$ git clone \<Paste SSH Here\></mark> without using **sudo** to avoid [Error: Permission denied (publickey)](https://docs.github.com/en/authentication/troubleshooting-ssh/error-permission-denied-publickey).
 
 # Deployment Processes
 
