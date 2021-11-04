@@ -10,7 +10,7 @@ Welcome to the hidden village wiki! Here are the basic documentation elements th
 ## Booting the environment from scratch
 
 ### Installation gotchas
-None so far!
+TODO: Using WSL on Windows
 
 # Deployment Processes
 
