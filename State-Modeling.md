@@ -1,3 +1,8 @@
+### Tutorial State Machine
+Here's a preview of the tutorial state machine: ![Tutorial State Diagram](https://stately.ai/registry/machines/c0642c2d-1849-4df5-a96d-bfa3d8bb6e95.png)
+Navigate to [the stately vizualizer for the tutorial machine](https://stately.ai/viz/c0642c2d-1849-4df5-a96d-bfa3d8bb6e95) to see an interactive version of the state machine
+
+
 Github kind of sucks, so support for this is not native on github. To see these state diagrams, make sure to have [the following chrome extension enabled](https://chrome.google.com/webstore/detail/mermaid-diagrams/phfcghedmopjadpojhmmaffjmfiakfil?hl=en-US) (and view this page in chrome).
 
 ```mermaid
