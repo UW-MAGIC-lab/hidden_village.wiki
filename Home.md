@@ -3,8 +3,6 @@ Welcome to the hidden village wiki! Here are the basic documentation elements th
 # About this project
 ## Theoretical Framework
 ## Storyline
-## Prototype/Design
-[Click here to view the figma prototype](https://www.figma.com/proto/BzGLMwlF84kb2z4wPzslZi/THV-O_prototype?page-id=0%3A1&node-id=224%3A2099&viewport=241%2C48%2C0.41&scaling=min-zoom&starting-point-node-id=224%3A2099). Prototype is best viewed in Chrome.
 
 # Getting started
 ## Booting the environment from scratch
@@ -18,3 +16,4 @@ Also see [using VS Code for editing and debugging with WSL](https://docs.microso
 
 # Deployment Processes
 
+This project utilizes a CI hook to deploy each new commit checked into the `main` branch to Netlify.
