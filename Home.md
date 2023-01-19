@@ -6,6 +6,7 @@ Welcome to the hidden village wiki! Here are the basic documentation elements th
 
 # Getting started
 ## Booting the environment from scratch
+On non-window machines, follow the instructions on the [repo README](https://github.com/UW-MAGIC-lab/hidden_village).
 
 ### Installation gotchas
 Using WSL on Windows:
@@ -15,5 +16,4 @@ Clone the repo with <code>$ git clone \<Paste SSH Here\></code> without using **
 Also see [using VS Code for editing and debugging with WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode).
 
 # Deployment Processes
-
 This project utilizes a CI hook to deploy each new commit checked into the `main` branch to Netlify.
