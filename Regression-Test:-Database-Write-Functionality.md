@@ -8,7 +8,7 @@ Date Added: April 19th, 2023
 
 The Database Write Functionality feature is located in ExperimentalTask.js and is responsible for recording motion data when the user is participating in a conjecture. It checks for URL parameters to determine if motion data recording is enabled and sets the frames per second (fps) for recording. If the recording parameter is set to true, the feature creates an interval to write motion data to the database at the specified fps.
 
-### Step-by-Step Instruction to Replicate "Happy Path"
+### Step-by-Step Instruction to Replicate Successful use of the feature aka Happy Path
 
 **Arrange:**
 
