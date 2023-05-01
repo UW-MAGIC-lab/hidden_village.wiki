@@ -8,7 +8,7 @@ Date Added: Februray 22nd, 2023
 
 The SignInScreen is a React component that allows users to log in using their email and password. If the user is not logged in when they load the website, they will be redirected to the SignInScreen. When the user inputs their email and password and clicks "Sign In", they will be redirected to the landing page of the application, which shows "Hidden Village" and a big "Start" button. If the user is already logged in when they load the website, they will be sent directly to the landing page.
 
-### Step-by-Step Instruction to Replicate "Happy Path"
+### Step-by-Step Instruction to Replicate Successful use of the feature aka Happy Path
 
 **Arrange:**
 
