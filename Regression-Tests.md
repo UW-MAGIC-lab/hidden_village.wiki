@@ -1,7 +1,12 @@
 # Links to different regression tests
 Regression tests, in lieu of automated tests, are going to be a first step for us to give security that the software is working. 
 
-Below are links for each major feature. Information that is covered by these links should include:
+Below are links for each major feature:
+- SignIn Screen: https://github.com/UW-MAGIC-lab/hidden_village/wiki/Regression-Test:-SignIn-Screen
+- Face Mesh: https://github.com/UW-MAGIC-lab/hidden_village/wiki/Regression-Test:-Face-Mesh
+- Database Write Functionality: https://github.com/UW-MAGIC-lab/hidden_village/wiki/Regression-Test:-Database-Write-Functionality
+
+Information that is covered by these links should include:
 - description of the feature
 - feature's author(s) name(s)
 - date feature was added
