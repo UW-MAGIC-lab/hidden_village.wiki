@@ -1,6 +1,7 @@
 ## Feature: SignInScreen
 
 Author: Christian Stewart and Ethan Stone,
+
 Date Added: Februray 22nd, 2023
 
 ### Description
