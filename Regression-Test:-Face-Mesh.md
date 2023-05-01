@@ -8,7 +8,7 @@ Date Added: March 22nd, 2023
 
 The Face Mesh Drawing feature is responsible for drawing a face mesh of the 468 face landmarks provided by MediaPipe. It draws tiny dots on the canvas for each of the landmarks, creating a visual representation of the face mesh on the screen. It uses the fillColor variable for the dots' fill color and the strokeColor variable for the dots' stroke color.
 
-### Step-by-Step Instruction to Replicate "Happy Path"
+### Step-by-Step Instruction to Replicate Successful use of the feature aka Happy Path
 
 **Arrange:**
 
