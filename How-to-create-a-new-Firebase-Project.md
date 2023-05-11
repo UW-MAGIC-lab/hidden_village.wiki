@@ -16,7 +16,7 @@
 
 **6. Once the project is created, you will be taken to the project overview page. This is where you can manage all aspects of your Firebase project.**
 
-**7. To add Firebase to your app, you need to create a Firebase app. Click on the "Web" icon (</>) to create a new web app.**
+**7. To add Firebase to your app, you need to create a Firebase app. Click on the "Web" icon (</>) to create a new web app. Give your app a nickname, which can be any name you want to identify your app. Click "Register App" to generate a Firebase configuration object.**
 ![image](https://github.com/UW-MAGIC-lab/hidden_village/assets/112580620/c7f6e470-91bb-4afd-a098-a18de451754a)
 
 **8. Enable Firebase services that you want to use in your app. You can enable services by clicking on the corresponding service from the Firebase console dashboard in the "Build" tab and following the setup instructions. For example, to use Firebase Authentication, click on the "Authentication" menu item and follow the steps to set up your authentication providers (same for Realtime Database). When setting up Realtime Database, be sure to set up on correct server and set rules to "Start in Locked Mode" (to ensure that there is no one from outside who is able to access the project's data).**
@@ -29,9 +29,12 @@
 **9. You will be given a configuration object that contains a unique set of keys that identify your Firebase app. This object needs to be added to your app's source code to enable Firebase services.**
 
 **10. On the sidebar to the left, click gear icon next to "Project Overview".**
+![image](https://github.com/UW-MAGIC-lab/hidden_village/assets/112580620/bdf989b5-efef-4d0b-a6a6-1b2f0d6d7bc6)
 
 **11. Then Click "Project Setting".**
+![image](https://github.com/UW-MAGIC-lab/hidden_village/assets/112580620/7153ec1a-7f21-43f7-87ca-a23fcdf20fac)
 
-**12. Copy the configuration object to your clipboard.**
+**12. Copy the configuration object to your clipboard because this will be the secret key which connects the webapp with Firebase.**
+![image](https://github.com/UW-MAGIC-lab/hidden_village/assets/112580620/bcda9e76-554f-4fd8-aa99-1cc9c4fd57aa)
 
-**13. This configuration will be used to set up your webapp with the firebase.**
+**13. Now, Firebase is set up!!**
