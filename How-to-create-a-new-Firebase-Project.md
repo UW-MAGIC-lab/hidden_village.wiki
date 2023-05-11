@@ -2,7 +2,7 @@
 
 1. Go to the Firebase Console website (https://console.firebase.google.com/) and sign in with your Google account credentials.
 2. Click on the "Add Project" button to create a new Firebase project.
-![image](https://github.com/UW-MAGIC-lab/hidden_village/assets/112580620/ab96b99e-741c-4297-86f0-897c439c1f92)
+![image](https://github.com/UW-MAGIC-lab/hidden_village/assets/112580620/f6a1e6ce-a550-4817-9e6a-37cf7965115d)
 3. Enter a project name in the field provided.
 4. Choose a country/region for your project location. This is important because it determines where your data will be stored and processed. Choose the region closest to your users for the best performance.
 5. Click "Create Project" to create your new Firebase project.
